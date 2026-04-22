@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="description" content="Power Wise — fines visualisation" />
+    <meta name="author" content="Tan Zhyi Phei" />
+    <title>RoadWise | Seatbelt Fines - Age</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/barbase.css">
+
+    <!-- D3 -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="js/scripts.js"></script>
+
+    <!-- Section switching JS -->
+    <script>
+        function showSection(id) {
+            document.querySelectorAll(".filter-section, #home-page")
+                .forEach(sec => sec.classList.add("hidden"));
+
+            document.getElementById(id).classList.remove("hidden");
+
+            document.querySelectorAll(".nav-btn")
+                .forEach(btn => btn.classList.remove("active"));
+
+            const map = {
+                "home-page": "Home",
+                "filter1": "Age Group Comparison",
+                "filter2": "Monthly Trend",
+                "filter3": "Jurisdiction Comparison"
+            };
+
+            const label = map[id];
+            const btn = [...document.querySelectorAll(".nav-btn")]
+                .find(b => b.textContent.trim() === label);
+            if (btn) btn.classList.add("active");
+        }
+    </script>
+</head>
+
+<body>
+<header>
+        <a href="#" onclick="goToPage('index.html')" class="nav-logo">
+            <img src="images/roadWiseLogo.png" alt="RoadWise Logo">
+        </a>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#" onclick="goToPage('index.html')" class="nav-link">Home</a></li>
+                <li><a href="#" onclick="goToPage('line.html')" class="nav-link">Road Safety Overview</a></li>
+                <li><a href="#" onclick="goToPage('bar.html')" class="nav-link">Seatbelt Fines - Age</a></li>
+                <li><a href="#" onclick="goToPage('donut.html')" class="nav-link">Seatbelt Fines - Method</a></li>
+                <li><a href="#" onclick="goToPage('about.html')" class="nav-link">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+<main>
+
+    <!-- HOME PAGE SECTION -->
+    <section id="home-page">
+
+        <section id="sec1">
+            <article id="content">
+                <h1>Stacked Bar Chart Dashboard</h1>
+                <p class="largetext">Explore seatbelt fine statistics interactively.</p>
+            </article>
+        </section>
+
+        <!-- FILTER NAVIGATION UNDER THE TITLE -->
+        <div class="section-nav">
+            <button class="nav-btn active" onclick="showSection('home-page')">Home</button>
+            <button class="nav-btn" onclick="showSection('filter1')">Age Group Comparison</button>
+            <button class="nav-btn" onclick="showSection('filter2')">Monthly Trend</button>
+            <button class="nav-btn" onclick="showSection('filter3')">Jurisdiction Comparison</button>
+        </div>
+
+        <section class="home-sections" id="headings">
+            <div id="stacked-bar-container">
+                <div class="chart-wrapper">
+                    <svg id="stackedBarChart" width="900" height="500"></svg>
+                </div>
+            </div>
+
+            <script src="js/stackedBar.js" defer></script>
+        </section>
+    </section>
+
+
+    <!-- FILTER 1 -->
+    <section id="filter1" class="filter-section hidden">
+        <div class="section-nav">
+            <button class="nav-btn" onclick="showSection('home-page')">Home</button>
+            <button class="nav-btn active" onclick="showSection('filter1')">Age Group Comparison</button>
+            <button class="nav-btn" onclick="showSection('filter2')">Monthly Trend</button>
+            <button class="nav-btn" onclick="showSection('filter3')">Jurisdiction Comparison</button>
+        </div>
+
+        <div class="filter-row">
+            <label for="filter1_year">Select Year:</label>
+            <select id="filter1_year">
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+            </select>
+        </div>
+
+        <div class="chart-container">
+            <div class="chart-area">
+                <svg id="filter1Chart" width="900" height="500"></svg>
+            </div>
+        </div>
+
+        <script src="js/filter1_ageGroup.js" defer></script>
+    </section>
+
+
+    <!-- FILTER 2 -->
+    <section id="filter2" class="filter-section hidden">
+        <div class="section-nav">
+            <button class="nav-btn" onclick="showSection('home-page')">Home</button>
+            <button class="nav-btn" onclick="showSection('filter1')">Age Group Comparison</button>
+            <button class="nav-btn active" onclick="showSection('filter2')">Monthly Trend</button>
+            <button class="nav-btn" onclick="showSection('filter3')">Jurisdiction Comparison</button>
+        </div>
+
+        <div class="filter-row">
+            <label for="filter2_age">Select Age Group:</label>
+            <select id="filter2_age">
+                <option value="0-16">0–16</option>
+                <option value="17-25">17–25</option>
+                <option value="26-39">26–39</option>
+                <option value="40-64">40–64</option>
+                <option value="65 and over">65 and over</option>
+            </select>
+
+            <label for="filter2_year">Select Year:</label>
+            <select id="filter2_year">
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+            </select>
+        </div>
+
+        <div class="chart-container">
+            <div class="chart-area">
+                <svg id="filter2Chart" width="900" height="500"></svg>
+            </div>
+        </div>
+
+        <script src="js/filter2_monthlyTrend.js" defer></script>
+    </section>
+
+
+    <!-- FILTER 3 -->
+    <section id="filter3" class="filter-section hidden">
+        <div class="section-nav">
+            <button class="nav-btn" onclick="showSection('home-page')">Home</button>
+            <button class="nav-btn" onclick="showSection('filter1')">Age Group Comparison</button>
+            <button class="nav-btn" onclick="showSection('filter2')">Monthly Trend</button>
+            <button class="nav-btn active" onclick="showSection('filter3')">Jurisdiction Comparison</button>
+        </div>
+
+        <div class="filter-row">
+            <label for="filter3_year">Select Year:</label>
+            <select id="filter3_year">
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+            </select>
+        </div>
+
+        <div class="chart-container">
+            <div class="chart-area">
+                <svg id="filter3Chart" width="1000" height="600"></svg>
+            </div>
+        </div>
+
+        <script src="js/filter3_jurisdiction.js" defer></script>
+    </section>
+
+    <!-- Data source -->
+    <div class="source">
+        <p>Data Source: <a
+                href="https://datahub.roadsafety.gov.au/safe-systems/safe-road-use/police-enforcement#anchor-seatbelt-noncompliance">BITRE
+                (Police Enforcement 2024 fines data)</a></p>
+        <p>Created with Gen AI Assistance</p>
+    </div>
+
+</main>
+
+<footer id="footer">
+    <section class="footer-item">
+        <p>&copy; 2025 RoadWise by DV_Group16 | Developed with assistance from GenAI</p>
+    </section>
+</footer>
+
+</body>
+</html>

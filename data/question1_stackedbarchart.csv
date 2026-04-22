@@ -1,0 +1,372 @@
+"YEAR","JURISDICTION","AGE_GROUP","Month (Name)","Sum(FINES)"
+2020,"ACT","All ages","January",143
+2020,"NSW","All ages","January",11720
+2020,"NT","All ages","January",2111
+2020,"QLD","All ages","January",6108
+2020,"SA","All ages","January",3935
+2020,"TAS","All ages","January",1332
+2020,"VIC","All ages","January",7757
+2020,"WA","All ages","January",2804
+2021,"ACT","All ages","January",60
+2021,"NSW","All ages","January",9602
+2021,"NT","All ages","January",1123
+2021,"QLD","All ages","January",10397
+2021,"SA","All ages","January",2684
+2021,"TAS","All ages","January",1129
+2021,"VIC","All ages","January",6342
+2021,"WA","All ages","January",1856
+2022,"ACT","All ages","January",41
+2022,"NSW","All ages","January",9722
+2022,"NT","All ages","January",1166
+2022,"QLD","All ages","January",55927
+2022,"SA","All ages","January",3046
+2022,"TAS","All ages","January",890
+2022,"VIC","All ages","January",7492
+2022,"WA","All ages","January",2186
+2023,"ACT","0-16","February",1
+2023,"ACT","0-16","November",1
+2023,"ACT","0-16","September",2
+2023,"NSW","0-16","April",8
+2023,"NSW","0-16","August",3
+2023,"NSW","0-16","December",6
+2023,"NSW","0-16","February",8
+2023,"NSW","0-16","January",8
+2023,"NSW","0-16","July",5
+2023,"NSW","0-16","June",4
+2023,"NSW","0-16","March",1
+2023,"NSW","0-16","May",2
+2023,"NSW","0-16","November",6
+2023,"NSW","0-16","October",5
+2023,"NSW","0-16","September",6
+2023,"VIC","0-16","April",2
+2023,"VIC","0-16","February",2
+2023,"VIC","0-16","January",2
+2023,"VIC","0-16","March",5
+2023,"VIC","0-16","May",1
+2023,"VIC","0-16","September",1
+2023,"ACT","17-25","April",2
+2023,"ACT","17-25","August",2
+2023,"ACT","17-25","December",3
+2023,"ACT","17-25","January",1
+2023,"ACT","17-25","July",8
+2023,"ACT","17-25","March",1
+2023,"ACT","17-25","May",3
+2023,"ACT","17-25","November",5
+2023,"ACT","17-25","September",2
+2023,"NSW","17-25","April",246
+2023,"NSW","17-25","August",200
+2023,"NSW","17-25","December",226
+2023,"NSW","17-25","February",236
+2023,"NSW","17-25","January",263
+2023,"NSW","17-25","July",141
+2023,"NSW","17-25","June",258
+2023,"NSW","17-25","March",231
+2023,"NSW","17-25","May",188
+2023,"NSW","17-25","November",191
+2023,"NSW","17-25","October",226
+2023,"NSW","17-25","September",187
+2023,"VIC","17-25","April",113
+2023,"VIC","17-25","August",115
+2023,"VIC","17-25","December",393
+2023,"VIC","17-25","February",122
+2023,"VIC","17-25","January",152
+2023,"VIC","17-25","July",84
+2023,"VIC","17-25","June",111
+2023,"VIC","17-25","March",154
+2023,"VIC","17-25","May",84
+2023,"VIC","17-25","November",281
+2023,"VIC","17-25","October",315
+2023,"VIC","17-25","September",134
+2023,"ACT","26-39","April",3
+2023,"ACT","26-39","August",1
+2023,"ACT","26-39","December",1
+2023,"ACT","26-39","February",3
+2023,"ACT","26-39","January",1
+2023,"ACT","26-39","July",2
+2023,"ACT","26-39","June",2
+2023,"ACT","26-39","March",1
+2023,"ACT","26-39","May",2
+2023,"ACT","26-39","November",1
+2023,"ACT","26-39","October",3
+2023,"ACT","26-39","September",1
+2023,"NSW","26-39","April",475
+2023,"NSW","26-39","August",245
+2023,"NSW","26-39","December",361
+2023,"NSW","26-39","February",305
+2023,"NSW","26-39","January",424
+2023,"NSW","26-39","July",257
+2023,"NSW","26-39","June",450
+2023,"NSW","26-39","March",331
+2023,"NSW","26-39","May",318
+2023,"NSW","26-39","November",288
+2023,"NSW","26-39","October",285
+2023,"NSW","26-39","September",303
+2023,"VIC","26-39","April",236
+2023,"VIC","26-39","August",275
+2023,"VIC","26-39","December",1372
+2023,"VIC","26-39","February",241
+2023,"VIC","26-39","January",257
+2023,"VIC","26-39","July",231
+2023,"VIC","26-39","June",223
+2023,"VIC","26-39","March",266
+2023,"VIC","26-39","May",201
+2023,"VIC","26-39","November",1050
+2023,"VIC","26-39","October",1254
+2023,"VIC","26-39","September",222
+2023,"ACT","40-64","August",4
+2023,"ACT","40-64","December",1
+2023,"ACT","40-64","February",3
+2023,"ACT","40-64","June",2
+2023,"ACT","40-64","March",2
+2023,"ACT","40-64","May",4
+2023,"ACT","40-64","November",1
+2023,"ACT","40-64","October",2
+2023,"ACT","40-64","September",2
+2023,"NSW","40-64","April",276
+2023,"NSW","40-64","August",191
+2023,"NSW","40-64","December",247
+2023,"NSW","40-64","February",237
+2023,"NSW","40-64","January",324
+2023,"NSW","40-64","July",191
+2023,"NSW","40-64","June",282
+2023,"NSW","40-64","March",264
+2023,"NSW","40-64","May",226
+2023,"NSW","40-64","November",174
+2023,"NSW","40-64","October",212
+2023,"NSW","40-64","September",197
+2023,"VIC","40-64","April",200
+2023,"VIC","40-64","August",200
+2023,"VIC","40-64","December",1807
+2023,"VIC","40-64","February",206
+2023,"VIC","40-64","January",202
+2023,"VIC","40-64","July",181
+2023,"VIC","40-64","June",173
+2023,"VIC","40-64","March",213
+2023,"VIC","40-64","May",168
+2023,"VIC","40-64","November",1184
+2023,"VIC","40-64","October",1473
+2023,"VIC","40-64","September",177
+2023,"ACT","65 and over","February",1
+2023,"ACT","65 and over","October",1
+2023,"NSW","65 and over","April",44
+2023,"NSW","65 and over","August",45
+2023,"NSW","65 and over","December",45
+2023,"NSW","65 and over","February",52
+2023,"NSW","65 and over","January",73
+2023,"NSW","65 and over","July",43
+2023,"NSW","65 and over","June",49
+2023,"NSW","65 and over","March",35
+2023,"NSW","65 and over","May",21
+2023,"NSW","65 and over","November",46
+2023,"NSW","65 and over","October",37
+2023,"NSW","65 and over","September",36
+2023,"VIC","65 and over","April",37
+2023,"VIC","65 and over","August",49
+2023,"VIC","65 and over","December",527
+2023,"VIC","65 and over","February",42
+2023,"VIC","65 and over","January",49
+2023,"VIC","65 and over","July",47
+2023,"VIC","65 and over","June",24
+2023,"VIC","65 and over","March",30
+2023,"VIC","65 and over","May",44
+2023,"VIC","65 and over","November",344
+2023,"VIC","65 and over","October",543
+2023,"VIC","65 and over","September",43
+2024,"NSW","0-16","April",9
+2024,"NSW","0-16","August",1
+2024,"NSW","0-16","December",5
+2024,"NSW","0-16","February",4
+2024,"NSW","0-16","January",5
+2024,"NSW","0-16","July",1
+2024,"NSW","0-16","June",3
+2024,"NSW","0-16","March",3
+2024,"NSW","0-16","May",3
+2024,"NSW","0-16","November",4
+2024,"NSW","0-16","October",5
+2024,"NSW","0-16","September",5
+2024,"SA","0-16","August",5
+2024,"SA","0-16","February",1
+2024,"SA","0-16","January",4
+2024,"SA","0-16","May",3
+2024,"SA","0-16","October",1
+2024,"SA","0-16","September",1
+2024,"VIC","0-16","April",0
+2024,"VIC","0-16","August",0
+2024,"VIC","0-16","December",0
+2024,"VIC","0-16","February",0
+2024,"VIC","0-16","January",0
+2024,"VIC","0-16","July",0
+2024,"VIC","0-16","June",0
+2024,"VIC","0-16","March",0
+2024,"VIC","0-16","May",0
+2024,"VIC","0-16","November",0
+2024,"VIC","0-16","October",0
+2024,"VIC","0-16","September",0
+2024,"ACT","17-25","December",3
+2024,"ACT","17-25","February",6
+2024,"ACT","17-25","January",2
+2024,"ACT","17-25","July",0
+2024,"ACT","17-25","March",2
+2024,"ACT","17-25","May",1
+2024,"ACT","17-25","November",3
+2024,"ACT","17-25","September",1
+2024,"NSW","17-25","April",215
+2024,"NSW","17-25","August",138
+2024,"NSW","17-25","December",195
+2024,"NSW","17-25","February",223
+2024,"NSW","17-25","January",275
+2024,"NSW","17-25","July",132
+2024,"NSW","17-25","June",175
+2024,"NSW","17-25","March",210
+2024,"NSW","17-25","May",135
+2024,"NSW","17-25","November",147
+2024,"NSW","17-25","October",162
+2024,"NSW","17-25","September",140
+2024,"SA","17-25","April",29
+2024,"SA","17-25","August",22
+2024,"SA","17-25","December",36
+2024,"SA","17-25","February",39
+2024,"SA","17-25","January",52
+2024,"SA","17-25","July",43
+2024,"SA","17-25","June",25
+2024,"SA","17-25","March",39
+2024,"SA","17-25","May",29
+2024,"SA","17-25","November",42
+2024,"SA","17-25","October",41
+2024,"SA","17-25","September",34
+2024,"VIC","17-25","April",276
+2024,"VIC","17-25","August",444
+2024,"VIC","17-25","December",2
+2024,"VIC","17-25","February",294
+2024,"VIC","17-25","January",324
+2024,"VIC","17-25","July",413
+2024,"VIC","17-25","June",366
+2024,"VIC","17-25","March",232
+2024,"VIC","17-25","May",273
+2024,"VIC","17-25","November",1
+2024,"VIC","17-25","October",1
+2024,"VIC","17-25","September",320
+2024,"ACT","26-39","April",1
+2024,"ACT","26-39","December",3
+2024,"ACT","26-39","February",4
+2024,"ACT","26-39","January",3
+2024,"ACT","26-39","July",3
+2024,"ACT","26-39","May",1
+2024,"ACT","26-39","November",2
+2024,"ACT","26-39","October",2
+2024,"ACT","26-39","September",2
+2024,"NSW","26-39","April",319
+2024,"NSW","26-39","August",240
+2024,"NSW","26-39","December",373
+2024,"NSW","26-39","February",304
+2024,"NSW","26-39","January",393
+2024,"NSW","26-39","July",174
+2024,"NSW","26-39","June",327
+2024,"NSW","26-39","March",358
+2024,"NSW","26-39","May",296
+2024,"NSW","26-39","November",244
+2024,"NSW","26-39","October",277
+2024,"NSW","26-39","September",268
+2024,"SA","26-39","April",63
+2024,"SA","26-39","August",55
+2024,"SA","26-39","December",56
+2024,"SA","26-39","February",62
+2024,"SA","26-39","January",69
+2024,"SA","26-39","July",72
+2024,"SA","26-39","June",54
+2024,"SA","26-39","March",94
+2024,"SA","26-39","May",59
+2024,"SA","26-39","November",60
+2024,"SA","26-39","October",57
+2024,"SA","26-39","September",59
+2024,"VIC","26-39","April",1188
+2024,"VIC","26-39","August",1888
+2024,"VIC","26-39","December",16
+2024,"VIC","26-39","February",1173
+2024,"VIC","26-39","January",1384
+2024,"VIC","26-39","July",1835
+2024,"VIC","26-39","June",1343
+2024,"VIC","26-39","March",1038
+2024,"VIC","26-39","May",1221
+2024,"VIC","26-39","November",13
+2024,"VIC","26-39","October",8
+2024,"VIC","26-39","September",1196
+2024,"ACT","40-64","August",1
+2024,"ACT","40-64","December",4
+2024,"ACT","40-64","January",11
+2024,"ACT","40-64","June",1
+2024,"ACT","40-64","November",1
+2024,"ACT","40-64","October",1
+2024,"NSW","40-64","April",222
+2024,"NSW","40-64","August",155
+2024,"NSW","40-64","December",238
+2024,"NSW","40-64","February",236
+2024,"NSW","40-64","January",245
+2024,"NSW","40-64","July",102
+2024,"NSW","40-64","June",220
+2024,"NSW","40-64","March",230
+2024,"NSW","40-64","May",188
+2024,"NSW","40-64","November",176
+2024,"NSW","40-64","October",143
+2024,"NSW","40-64","September",189
+2024,"SA","40-64","April",81
+2024,"SA","40-64","August",86
+2024,"SA","40-64","December",71
+2024,"SA","40-64","February",81
+2024,"SA","40-64","January",87
+2024,"SA","40-64","July",78
+2024,"SA","40-64","June",54
+2024,"SA","40-64","March",104
+2024,"SA","40-64","May",67
+2024,"SA","40-64","November",72
+2024,"SA","40-64","October",72
+2024,"SA","40-64","September",49
+2024,"VIC","40-64","April",1664
+2024,"VIC","40-64","August",2491
+2024,"VIC","40-64","December",12
+2024,"VIC","40-64","February",1677
+2024,"VIC","40-64","January",2000
+2024,"VIC","40-64","July",2319
+2024,"VIC","40-64","June",1939
+2024,"VIC","40-64","March",1399
+2024,"VIC","40-64","May",1783
+2024,"VIC","40-64","November",10
+2024,"VIC","40-64","October",11
+2024,"VIC","40-64","September",1678
+2024,"ACT","65 and over","October",1
+2024,"NSW","65 and over","April",45
+2024,"NSW","65 and over","August",33
+2024,"NSW","65 and over","December",51
+2024,"NSW","65 and over","February",50
+2024,"NSW","65 and over","January",45
+2024,"NSW","65 and over","July",29
+2024,"NSW","65 and over","June",32
+2024,"NSW","65 and over","March",56
+2024,"NSW","65 and over","May",21
+2024,"NSW","65 and over","November",41
+2024,"NSW","65 and over","October",32
+2024,"NSW","65 and over","September",29
+2024,"SA","65 and over","April",27
+2024,"SA","65 and over","August",33
+2024,"SA","65 and over","December",28
+2024,"SA","65 and over","February",38
+2024,"SA","65 and over","January",44
+2024,"SA","65 and over","July",23
+2024,"SA","65 and over","June",19
+2024,"SA","65 and over","March",42
+2024,"SA","65 and over","May",30
+2024,"SA","65 and over","November",32
+2024,"SA","65 and over","October",28
+2024,"SA","65 and over","September",26
+2024,"VIC","65 and over","April",528
+2024,"VIC","65 and over","August",625
+2024,"VIC","65 and over","December",3
+2024,"VIC","65 and over","February",571
+2024,"VIC","65 and over","January",645
+2024,"VIC","65 and over","July",652
+2024,"VIC","65 and over","June",563
+2024,"VIC","65 and over","March",414
+2024,"VIC","65 and over","May",561
+2024,"VIC","65 and over","November",5
+2024,"VIC","65 and over","October",5
+2024,"VIC","65 and over","September",453

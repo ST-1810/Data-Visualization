@@ -1,0 +1,396 @@
+/************************
+/ *Charlotte Charts CSS*/
+
+/******************************/
+/* Changes for Group Project */
+/******************************/
+.important-tooltip {
+    color: #d32f2f;
+    font-weight: 800;
+}
+
+.chart-h1 {
+    font-size: 2em;
+}
+
+/************************************/
+/* Styles for the Choropleth Map    */
+/************************************/
+#map-section {
+    width: 100%;
+    max-width: 1100px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+}
+
+#map-section p {
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 0.5em;
+    text-align: right;
+}
+
+.map-layout {
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 20px;
+}
+
+#australiaStatesMap {
+    flex: 5 1 0;
+    min-width: 300px;
+    max-width: 1000px;
+}
+
+.side-panel {
+    flex: 2 1 0;
+    min-width: 120px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.map-notes {
+    font-size: 1em;
+    color: #555;
+    margin-top: 5px;
+    line-height: 1.6;
+    background: #f5f5f8;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+    text-align: justify;
+}
+
+.zoom-info-box {
+    display: none;
+    /* hidden by default */
+    position: absolute;
+    /* now it will follow the mouse */
+    background: #ffffff;
+    padding: 12px 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 20px;
+    line-height: 1.5em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    pointer-events: none;
+    /* prevent it from blocking mouse events */
+}
+
+#zoomInfoContent {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #F95738;
+    display: block;
+    margin-bottom: 6px;
+}
+
+
+/* Responsive adjustments for map */
+@media (max-width: 700px) {
+    .map-layout {
+        flex-direction: column;
+        max-width: 100%;
+    }
+
+    #australiaStatesMap,
+    .side-panel {
+        max-width: 100%;
+        min-width: 0;
+    }
+
+    #australiaStatesMap svg text {
+        font-size: 1.6em;
+    }
+
+    /* Responsive legend text */
+    .legend-container,
+    .legend-container text {
+        font-size: 1.5em;
+        text-align: center;
+        margin-top: 10px;
+    }
+
+    /* Responsive reset button */
+    .reset-btn {
+        font-size: 1.2em;
+        padding: 8px 12px;
+        width: 100%;
+        box-sizing: border-box;
+        margin-bottom: 8px;
+    }
+
+    .button-container {
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+/* Map paths */
+.state {
+    stroke: #fff;
+    stroke-width: 0.8px;
+}
+
+/* Bubble circles */
+.bubble {
+    stroke: #fa9a55;
+    stroke-width: 1px;
+    fill: #fa9a55;
+    opacity: 0.8;
+}
+
+.bubble:hover {
+    stroke: #F95738;
+    stroke-width: 3px;
+    fill: #ff9531;
+    opacity: 1;
+}
+
+.legend-rect {
+    stroke: #333;
+    stroke-width: 0.5px;
+}
+
+/* Tooltip */
+.map-tooltip {
+    position: absolute;
+    text-align: center;
+    padding: 6px;
+    font: 14px sans-serif;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    border-radius: 4px;
+    pointer-events: none;
+    opacity: 0;
+}
+
+/* Reset Zoom Button */
+.reset-btn {
+    font-size: 20px;
+    padding: 12px 18px;
+    background: #444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+.button-container {
+    margin-top: 1.5em;
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+}
+
+.reset-btn:hover {
+    background: #222;
+}
+
+/* Stroyline */
+.story-title {
+    font-size: 2em;
+}
+
+.story-intro {
+    font-size: 1.2em !important;
+    color: black !important;
+    line-height: 1.6;
+    margin-bottom: 0;
+    text-align: left !important;
+}
+
+
+/************************************/
+/* Styles for the Monthly Line Chart */
+/************************************/
+#monthly-line-chart svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#monthly-line-chart {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: visible;
+}
+
+#monthly-line-chart svg text {
+    font-size: 1.2em;
+}
+
+#monthly-line-chart .axis-x text,
+#monthly-line-chart .axis-y text {
+    font-size: 1.5em;
+}
+
+.chart-title {
+    font-size: 1.4em !important;
+}
+
+/* Increase font size for small screens */
+@media (max-width: 700px) {
+    #monthly-line-chart svg text {
+        font-size: 1.8em;
+    }
+
+    #monthly-line-chart .axis-x text,
+    #monthly-line-chart .axis-y text {
+        font-size: 2em;
+    }
+}
+
+.monthly-layout {
+    margin-top: 8em !important;
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    align-items: flex-start;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* Tooltip styling & transition */
+.tooltip {
+    position: absolute;
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Roboto, sans-serif;
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    z-index: 99999;
+}
+
+#chart-controls {
+    margin-bottom: 15px;
+}
+
+/* Year filter button styling */
+.filter-btn {
+    margin-right: 5px;
+    padding: 5px 10px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #f4f4f4;
+}
+
+.filter-btn:hover {
+    background-color: #ddd;
+}
+
+/* Make the year slider longer */
+#yearSlider {
+    width: 300px;
+}
+
+#yearValue {
+    margin-right: 15px;
+}
+
+.monthly-notes {
+    flex: 1 1 0;
+    min-width: 220px;
+    max-width: 320px;
+    align-self: flex-end;
+    font-size: 14px;
+    color: #444;
+    margin-top: 0;
+    margin-bottom: 0;
+    line-height: 1.6;
+    background: #f5f5f8;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+    text-align: start;
+}
+
+/************************************/
+/* Styles for the Annual Line Chart */
+/************************************/
+#annual-line-chart svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 900px;
+    margin-bottom: 0;
+}
+
+/* Toggle Button Styling */
+.metric-btn {
+    background-color: #f5f5f5;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    color: #333;
+    padding: 6px 12px;
+    margin-right: 8px;
+    cursor: pointer;
+    font-family: 'Roboto', sans-serif;
+    transition: all 0.2s ease;
+}
+
+.metric-btn:hover {
+    background-color: #e2d6dc;
+}
+
+.metric-btn.active {
+    background-color: #75485E;
+    color: #fff;
+    border-color: #75485E;
+}
+
+/* Legend layout (optional enhancement) */
+.legend-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Chart subtitle style */
+.chart-subtitle {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 2em;
+}
+
+
+/*******************************************/
+/* Source Section for map, annual, monthly */
+/******************************************/
+/* Source section */
+.source {
+    margin-top: 3em;
+    font-size: 0.85em;
+}
+
+.source a {
+    text-decoration: none;
+}
+
+.source a:hover {
+    text-decoration: underline;
+}

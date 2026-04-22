@@ -1,0 +1,136 @@
+<!-- Home Page for Data Visualisation -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML5, tags">
+    <meta name="author" content="DV_Group 16">
+    <title>RoadWise - Home</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/scripts.js"></script>
+</head>
+
+<body>
+    <header>
+        <a href="#" onclick="goToPage('index.html')" class="nav-logo">
+            <img src="images/roadWiseLogo.png" alt="RoadWise Logo">
+        </a>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#" onclick="goToPage('index.html')" class="nav-link">Home</a></li>
+                <li><a href="#" onclick="goToPage('line.html')" class="nav-link">Road Safety Overview</a></li>
+                <li><a href="#" onclick="goToPage('bar.html')" class="nav-link">Seatbelt Fines - Age</a></li>
+                <li><a href="#" onclick="goToPage('donut.html')" class="nav-link">Seatbelt Fines - Method</a></li>
+                <li><a href="#" onclick="goToPage('about.html')" class="nav-link">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section id="home-page">
+
+            <!-- ---- Updated Hero Section ---- -->
+            <section id="sec1">
+                <article id="content">
+                    <h1>Welcome to RoadWise</h1>
+
+                    <p class="largetext">
+                        RoadWise presents a series of interactive data visualisations exploring seatbelt
+                        enforcement and road safety trends across Australia. Using two national datasets,
+                        the charts reveal how fines, fatalities, and crash patterns evolve across years,
+                        states, and demographics.
+                    </p>
+
+                    <p class="largetext">
+                        Each chart is designed to help users observe patterns, compare regions, and gain
+                        clearer insights into enforcement outcomes and road safety behaviour.
+                    </p>
+
+                    <div class="button-row">
+                        <a href="#" class="home-buttons shiny-button" onclick="goToPage('#visualisations-overview')"
+                            title="View Charts">
+                            Explore Visualisations
+                        </a>
+                    </div>
+                </article>
+            </section>
+
+            <section id="visualisations-overview">
+                <div class="visualisation-intro">
+                    <h2 id="headings">Our Visualisations</h2>
+                    <p>
+                        Each visualisation focuses on a different perspective of the datasets — from yearly trends,
+                        to enforcement breakdowns, to geographic comparison. Select a chart to begin exploring.
+                    </p>
+                </div>
+            </section>
+
+            <!-- ---- Updated Statistics Overview Section ---- -->
+            <!-- Line Chart & Map Section 1-->
+            <section class="home-sections" id="headings">
+                <h3>Choropleth Map – Fines & Fatal Crashes by Jurisdiction</h3>
+                <p>
+                    This combined choropleth and bubble map compares states using two datasets at once.
+                    State colour intensity represents total fines, while bubble size shows fatal crash counts.
+                    Users can zoom into each region, view detailed information, inspect tooltips, and compare
+                    both enforcement output and safety outcomes simultaneously.
+                </p>
+                <h3>Line Charts – Annual & Monthly Trends</h3>
+                <p>
+                    The annual line chart compares two key safety indicators: yearly total fatalities and
+                    yearly fatal crash counts (2020–2025). It highlights whether increases in fatalities
+                    align with increases in crash incidents.
+                    <br><br>
+                    The monthly line chart shows how fatalities fluctuate across the months of each year,
+                    revealing seasonal patterns such as mid-year peaks or holiday-period spikes.
+                </p>
+                <button class="home-buttons" onclick="goToPage('line.html')">View Line & Map</button>
+                <br>
+                <br>
+            </section>
+
+            <!-- Stacked Bar Chart Section 2-->
+            <section class="home-sections" id="headings">
+                <div class="chart-summary-box">
+
+                    <!-- Stacked Bar Chart -->
+                    <h3>Stacked Bar Chart – Fines by Age Group</h3>
+                    <p>
+                        This chart visualises total seatbelt fines from 2020–2024, grouped by age category.
+                        Each bar represents a year, and each colour segment shows the proportional distribution
+                        of fines among age groups. It provides clear insight into long-term enforcement trends
+                        and demographic patterns.
+                    </p>
+                    <button class="home-buttons" onclick="goToPage('bar.html')">View Bar Chart</button>
+                    <br>
+                    <br>
+                </div>
+            </section>
+
+            <!-- Donut Chart Section 3-->
+            <section class="home-sections" id="headings">
+                <h3>Donut Chart – Camera vs Police Enforcement</h3>
+                <p>
+                    This chart breaks down fines issued by police and camera enforcement. Filters allow users
+                    to explore differences by year, jurisdiction, and age group. A special summary box also
+                    highlights enforcement patterns across remote and regional Australia.
+                </p>
+                <button class="home-buttons" onclick="goToPage('donut.html')">View Donut Chart</button>
+            </section>
+            <section id="last-content-pic"></section>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <section class="footer-item">
+            <p>&copy; 2025 RoadWise by DV_Group16 | Developed with assistance from GenAI</p>
+        </section>
+    </footer>
+</body>
+
+</html>

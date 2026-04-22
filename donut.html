@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="HTML5, tags">
+  <meta name="author" content="Shobna Theavy">
+  <title>RoadWise | Seatbelt Fines - Method</title>
+  
+  <!-- CSS files -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/donutbase.css">
+</head>
+
+<body>
+  <header>
+    <a href="#" onclick="goToPage('index.html')" class="nav-logo">
+      <img src="images/roadWiseLogo.png" alt="RoadWise Logo">
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#" onclick="goToPage('index.html')" class="nav-link">Home</a></li>
+        <li><a href="#" onclick="goToPage('line.html')" class="nav-link">Road Safety Overview</a></li>
+        <li><a href="#" onclick="goToPage('bar.html')" class="nav-link">Seatbelt Fines - Age</a></li>
+        <li><a href="#" onclick="goToPage('donut.html')" class="nav-link">Seatbelt Fines - Method</a></li>
+        <li><a href="#" onclick="goToPage('about.html')" class="nav-link">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="donut-container">
+      <h1 class="chart-h1">Seatbelt Fines - Detection Method Donut Chart</h1>
+
+      <!-- Filter section -->
+      <div class="donut-filter-bar">
+        <label for="yearFilter">Year:</label>
+        <select id="yearFilter"></select>
+
+        <label for="jurisdictionFilter">Jurisdiction:</label>
+        <select id="jurisdictionFilter"></select>
+
+        <label for="locationDropdown">Location:</label>
+        <select id="locationDropdown"></select>
+      </div>
+
+      <!-- Donut chart container -->
+      <div id="donut"></div>
+
+      <!-- Data source -->
+      <div class="source">
+        <p>Data Source: <a href="https://datahub.roadsafety.gov.au/safe-systems/safe-road-use/police-enforcement#anchor-seatbelt-noncompliance">BITRE (Police Enforcement 2024 fines data)</a></p>
+        <p>Created with Gen AI Assistance</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 RoadWise by DV_Group16 | Developed with assistance from GenAI</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="js/scripts.js"></script>
+  <script src="js/donut.js"></script>
+</body>
+
+</html>

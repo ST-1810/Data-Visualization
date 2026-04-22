@@ -1,0 +1,171 @@
+<!-- Home Page for Energy Consumption Australia -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML5, tags">
+    <meta name="author" content="Charlotte Loke">
+    <title>RoadWise | Road Safety Overview</title>
+    <!-- References to external CSS files -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/linebase.css">
+</head>
+
+<body>
+    <header>
+        <a href="#" onclick="goToPage('index.html')" class="nav-logo">
+            <img src="images/roadWiseLogo.png" alt="RoadWise Logo">
+        </a>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#" onclick="goToPage('index.html')" class="nav-link">Home</a></li>
+                <li><a href="#" onclick="goToPage('line.html')" class="nav-link">Road Safety Overview</a></li>
+                <li><a href="#" onclick="goToPage('bar.html')" class="nav-link">Seatbelt Fines - Age</a></li>
+                <li><a href="#" onclick="goToPage('donut.html')" class="nav-link">Seatbelt Fines - Method</a></li>
+                <li><a href="#" onclick="goToPage('about.html')" class="nav-link">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- ================= -->
+        <!-- Choropleth Map    -->
+        <!-- ================= -->
+        <section id="map-section">
+            <h1 class="story-title">
+                Overview of Seatbelt Fines and Fatal Crashes Across Australian States
+            </h1>
+            <p class="story-intro">
+                This choropleth map provides an overview of road safety patterns across Australia by displaying
+                seatbelt fines and fatal crashes for each state. The blue shading represents the total number of
+                seatbelt fines, while the orange circles indicate the number of fatal crashes.
+            </p>
+
+            <div class="map-layout">
+                <div id="australiaStatesMap"></div>
+                <div id="zoomInfoBox" class="zoom-info-box"></div>
+                <div class="side-panel">
+                    <div class="map-storyline-points">
+                        <h3>How to Read the Map</h3>
+                        <hr>
+                        <ul>
+                            <li><strong>Darker blue</strong> = higher seatbelt fines</li><br>
+                            <li><strong>Larger orange bubble</strong> = more fatal crashes</li><br>
+                            <li>Seatbelt fines and Fatal crashes are <strong>not directly related</strong>; they are
+                                shown together to give a general
+                                geographical overview only.</li><br>
+                            <li><strong>Double-click</strong> a state to zoom and explore its values.</li>
+                            <li><strong>Single-click</strong> or use <strong>Reset View</strong> to return to the
+                                default map.</li>
+                        </ul>
+                    </div>
+                    <div class="button-container">
+                        <button id="resetZoomBtn" class="reset-btn">Reset View</button>
+                    </div>
+                    <div class="map-notes">
+                        <p>📌Note: Fines shown are absolute counts per state and do not account for differences
+                            in population or the number of drivers. Differences may reflect state size rather than
+                            compliance rate.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= -->
+        <!-- Annual Line Chart -->
+        <!-- ================= -->
+        <section id="annual-chart-section">
+            <div class="monthly-layout">
+                <div>
+                    <h1 class="chart-h1">Annual Trends in Road Fatalities and Fatal Crashes<br> (2020-2025)</h1>
+                    <p class="chart-subtitle">This line chart shows how the total number of road fatalities and
+                        fatal crashes changed across Australia between 2020 and 2025. It provides a year-by-year
+                        overview
+                        of overall road safety outcomes, allowing users to observe whether fatalities and fatal
+                        crash
+                        counts increased, decreased, or remained stable over time.</p>
+                    <div id="metric-controls" style="margin-bottom: 15px;">
+                        <button id="fatalitiesBtn" class="metric-btn active">Total Fatalities</button>
+                        <button id="crashesBtn" class="metric-btn">Total Fatal Crashes</button>
+                    </div>
+                    <div id="annual-line-chart"></div>
+                    <div class="legend-container"></div>
+                </div>
+                <div class="monthly-notes">
+                    <strong>📌Definitions</strong>
+                    <hr>
+                    <ul>
+                        <li><strong>Road Fatalities</strong> = The number of people who died in road crashes.</li>
+                        <li><strong>Fatal Crashes</strong> = The number of crash incidents that resulted in at least
+                            one death. (One fatal crash can involve multiple fatalities.)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= -->
+        <!-- Monthly Line + Area Chart -->
+        <!-- ============================= -->
+        <section id="monthly-chart-section">
+            <div class="monthly-layout">
+                <div>
+                    <h1 class="chart-h1">Monthly Variations in Road Fatalities (2020-2025)</h1>
+                    <p class="chart-subtitle">This chart shows how the number of road fatalities fluctuates from
+                        month to month across the years 2020 to 2025. Each line represents a different year,
+                        allowing you to compare seasonal patterns, identify consistent high-fatality months, and
+                        observe unusual spikes or dips.
+                    </p>
+                    <!-- Filter Controls -->
+                    <div id="chart-controls">
+                        <label for="yearSlider"><strong>Year:</strong></label>
+                        <input type="range" id="yearSlider" min="2020" max="2025" step="1" value="2025">
+                        <span id="yearValue">2025</span>
+                        <button class="filter-btn" data-year="2020">2020</button>
+                        <button class="filter-btn" data-year="2021">2021</button>
+                        <button class="filter-btn" data-year="2022">2022</button>
+                        <button class="filter-btn" data-year="2023">2023</button>
+                        <button class="filter-btn" data-year="2024">2024</button>
+                        <button class="filter-btn" data-year="2025">2025</button>
+                    </div>
+                    <div id="monthly-line-chart"></div>
+                </div>
+                <div class="monthly-notes">
+                    <p><strong>📌Note on 2025 Data Completeness</strong><br>
+                        Data for the months of <strong>October, November, and December 2025</strong> is currently
+                        unavailable because
+                        official road fatalities statistics have only been released up to September 2025.<br>
+                        For visual continuity in the line chart, these final three months are temporarily shown as 0
+                        fatalities, but they do not represent actual recorded values.</p>
+                </div>
+            </div>
+            <div class="source">
+                <p>Data Source: <br><a
+                        href="https://datahub.roadsafety.gov.au/progress-reporting/monthly-road-deaths#anchor-download-data">
+                        - Australian Road Deaths Database September 2025</a><br>
+                    <a
+                        href="https://datahub.roadsafety.gov.au/safe-systems/safe-road-use/police-enforcement#anchor-seatbelt-noncompliance">
+                        - BITRE(Police Enforcement 2024 fines data)</a>
+                </p>
+                <p>Created with Gen AI Assistance</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Website Footer -->
+    <footer id="footer">
+        <section class="footer-item">
+            <p>&copy; 2025 RoadWise by DV_Group16 | Developed with assistance from GenAI</p>
+        </section>
+    </footer>
+
+    <!-- Load your scripts here -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="js/scripts.js"></script>
+    <script src="js/choropleth-map.js"></script>
+    <script src="js/annual-line-chart.js"></script>
+    <script src="js/monthly-line-chart.js"></script>
+</body>
+
+</html>
